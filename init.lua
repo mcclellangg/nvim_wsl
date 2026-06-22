@@ -1,5 +1,5 @@
 print("Using: nvim_wsl/init.lua")
--- require("config.lazy")
+require("config.lazy")
 
 -- ==== GREAT Advent of Neovim ====
 vim.opt.clipboard = "unnamedplus"
