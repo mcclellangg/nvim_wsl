@@ -1,5 +1,6 @@
 -- lua/plugins/treesitter.lua
 return {
+	enabled = true,
 	'nvim-treesitter/nvim-treesitter',
 	lazy = false,
 	build = ':TSUpdate',
@@ -13,5 +14,6 @@ return {
 			"markdown_inline",
 			"bash",
 			"python",
-		}}
+		}
 	}
+}

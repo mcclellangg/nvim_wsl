@@ -16,11 +16,12 @@ vim.opt.relativenumber = true
 vim.opt.number = true
 vim.api.nvim_set_hl(0, "Comment", { fg = "#FF0000" })
 
+--BUG
 vim.api.nvim_create_autocmd('TextYankPost', {
   desc = 'Highlight when yanking (copying) text',
   group = vim.api.nvim_create_augroup('kickstart-highlight-yank', { clear = true }),
   callback = function()
-    vim.hl.hl_op()
+    vim.hl.on_yank({higroup='Visual', timeout=300})
   end,
 })
 
