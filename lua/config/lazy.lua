@@ -26,10 +26,17 @@ require("lazy").setup({
   spec = {
     -- import your plugins
     { import = "plugins" },
+    -- Toggle comment to test one at a time: 
+    -- { "folke/tokyonight.nvim", config = function() vim.cmd.colorscheme "tokyonight-night" end },
+    -- {"ellisonleao/gruvbox.nvim", config = function() vim.cmd.colorscheme "gruvbox" end},
+    -- { "rebelot/kanagawa.nvim", config = function() vim.cmd.colorscheme "kanagawa-wave" end },
+    -- { "scottmckendry/cyberdream.nvim", config = function() vim.cmd.colorscheme "cyberdream" end },
+    -- { "EdenEast/nightfox.nvim", config = function() vim.cmd.colorscheme "carbonfox" end },
+    -- { "sainnhe/sonokai", config = function() vim.cmd.colorscheme "sonokai" end },
   },
   -- Configure any other settings here. See the documentation for more details.
-  -- colorscheme that will be used when installing plugins.
-  -- install = { colorscheme = { "habamax" } },
+  -- colorscheme that will be used when installing plugins. 
+  install = { colorscheme = { "habamax" } },
   -- automatically check for plugin updates
   checker = { enabled = true },
 })

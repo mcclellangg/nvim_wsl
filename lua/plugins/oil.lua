@@ -1,3 +1,4 @@
+-- lua/plugins/oil.lua
 return {
 	enabled = true,
 	'stevearc/oil.nvim',
