@@ -4,16 +4,8 @@ return {
 	'nvim-treesitter/nvim-treesitter',
 	lazy = false,
 	build = ':TSUpdate',
-	opts = {
-		ensure_installed = {
-			"lua",
-			"vim",
-			"vimdoc",
-			"query",
-			"markdown",
-			"markdown_inline",
-			"bash",
-			"python",
-		}
-	}
-}
+	config = function ()
+	  require('nvim-treesitter').install({'rust', 'lua', 'vim', 'python', 'markdown', 'fish' , 'c'})
+	end
+      }
+
