@@ -61,5 +61,5 @@ vim.api.nvim_create_autocmd("BufWritePre", {
 })
 
 --Enable lsps
--- vim.lsp.enable("lua_ls")
+vim.lsp.enable("lua_ls")
 -- vim.lsp.enable("ty")
