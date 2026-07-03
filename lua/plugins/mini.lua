@@ -1,5 +1,5 @@
 -- lua/plugins/mini.lua
-return { 
+return {
 	enabled = true,
 	'nvim-mini/mini.nvim', 
 	version = '*',
